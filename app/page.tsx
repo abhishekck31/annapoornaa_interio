@@ -18,8 +18,8 @@ import FAQSection from '@/components/faq-section'
 import ClientLogosSection from '@/components/client-logos-section'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Interior Designers in Bangalore | Interiors & Construction | ACIPL' },
-  description: 'Looking for the best interior designers in Bangalore? Annapoornaa Interio provides premium home interiors, turnkey construction, and office renovation in Yelahanka & Bangalore. 10+ Years Exp.',
+  title: { absolute: 'Interior Designers & Home Builders in Yelahanka, Bangalore | ACIPL' },
+  description: 'Interior designers and house builders in Yelahanka New Town, Bangalore: home and office interiors, renovation, turnkey construction. Call +91 99000 94942.',
   keywords: [
     'Interior Designers in Bangalore',
     'Interior Designers in Yelahanka',
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
     canonical: absoluteUrl('/'),
   },
   openGraph: {
-    title: 'Top Interior Designers in Bangalore | Turnkey Interiors & Decorators',
-    description: 'Looking for the best interior designers in Bangalore? ACIPL offers expert residential and commercial interior solutions. Get a free quote today!',
+    title: 'Interior Designers & Home Builders in Yelahanka, Bangalore | ACIPL',
+    description: 'Home and office interiors, renovation and turnkey house construction from our Yelahanka New Town office, serving all of Bangalore.',
     url: absoluteUrl('/'),
     siteName: siteConfig.name,
     images: [
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Top Interior Designers in Bangalore | Turnkey Interiors & Decorators',
-    description: 'ACIPL offers turnkey interior design and construction services across Bangalore. Transforming houses into beautiful homes.',
+    title: 'Interior Designers & Home Builders in Yelahanka, Bangalore | ACIPL',
+    description: 'Home and office interiors, renovation and turnkey house construction from our Yelahanka New Town office, serving all of Bangalore.',
     images: [siteConfig.ogImage],
   },
   robots: {

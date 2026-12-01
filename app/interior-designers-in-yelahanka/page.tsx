@@ -13,8 +13,8 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from "@/lib/seo/schema
 import { yelahankaInteriorFaqs } from "@/lib/seo/hand-built-faqs"
 
 export const metadata: Metadata = {
-  title: { absolute: "Interior Designers in Yelahanka, Bangalore | ACIPL" },
-  description: "Looking for expert interior designers in Yelahanka? ACIPL offers premium home and office interior design, modular kitchens and turnkey fit-outs across Yelahanka and North Bangalore.",
+  title: { absolute: "Interior Designers in Yelahanka New Town, Bangalore | ACIPL" },
+  description: "Home and office interior designers based in Yelahanka New Town: modular kitchens, wardrobes and turnkey fit-outs across North Bangalore. Call +91 99000 94942.",
   alternates: {
     canonical: 'https://www.ac-ipl.in/interior-designers-in-yelahanka',
   },

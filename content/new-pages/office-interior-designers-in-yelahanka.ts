@@ -12,7 +12,7 @@ export const officeInteriorDesignersInYelahanka: NewLandingPage = {
 
   title: "Office Interior Designers in Yelahanka, Bangalore | ACIPL",
   description:
-    "Office interior designers in Yelahanka for offices, clinics, showrooms and coaching centres along Doddaballapur Road and the airport corridor.",
+    "Office, clinic, showroom and coaching-centre interiors in Yelahanka, along Doddaballapur Road and the airport corridor. Call +91 99000 94942.",
   h1: "Office Interior Designers in Yelahanka, Bangalore",
   heroBadge: "Our own office is in Yelahanka New Town",
   heroSubtitle:

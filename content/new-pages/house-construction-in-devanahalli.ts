@@ -10,9 +10,9 @@ export const houseConstructionInDevanahalli: NewLandingPage = {
   breadcrumbLabel: "House Construction in Devanahalli",
   parent: { name: "House Construction Company in Bangalore", path: "/house-construction-company-in-bangalore" },
 
-  title: "House Construction in Devanahalli, Bangalore | ACIPL",
+  title: "House & Villa Construction in Devanahalli, Bangalore | ACIPL",
   description:
-    "House construction in Devanahalli for plot owners near the airport: homes and villas, planning-authority approvals, height clearance and supervised builds.",
+    "Homes and villas in Devanahalli for plot owners near the airport: approvals, height clearance and supervised builds. Call +91 99000 94942.",
   h1: "House Construction in Devanahalli, Bangalore",
   heroBadge: "Up the airport road from our Yelahanka office",
   heroSubtitle:

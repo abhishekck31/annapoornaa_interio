@@ -10,9 +10,9 @@ export const homeRenovationInYelahanka: NewLandingPage = {
   breadcrumbLabel: "Home Renovation in Yelahanka",
   parent: { name: "Home Renovation in Bangalore", path: "/home-renovation-in-bangalore" },
 
-  title: "Home Renovation in Yelahanka, Bangalore | ACIPL",
+  title: "Home Renovation Contractors in Yelahanka, Bangalore | ACIPL",
   description:
-    "Home renovation in Yelahanka from our New Town office: seepage and waterproofing, kitchen and bathroom remodels, rewiring and adding floors to old houses.",
+    "Yelahanka home renovation: seepage and waterproofing, kitchen and bathroom remodels, rewiring and extra floors, from our New Town office. Call +91 99000 94942.",
   h1: "Home Renovation in Yelahanka, Bangalore",
   heroBadge: "Based in Yelahanka New Town",
   heroSubtitle:

@@ -52,9 +52,9 @@ export const landingPages: LandingPage[] = [
     slug: "modular-kitchen-in-yelahanka",
     service: "Modular Kitchen",
     location: "Yelahanka",
-    title: "Modular Kitchen in Yelahanka | Design & Installation | ACIPL",
+    title: "Modular Kitchen in Yelahanka, Bangalore | Design & Fitting | ACIPL",
     description:
-      "Modular kitchen design and installation in Yelahanka, Bangalore. Moisture-resistant carcasses, soft-close hardware, transparent per-unit pricing and a 45-day handover. Free site measurement.",
+      "Modular kitchens in Yelahanka: moisture-resistant carcasses, soft-close hardware, per-unit pricing, 45-day handover. Free site measurement: +91 99000 94942.",
     h1: "Modular Kitchen in Yelahanka",
     heroSubtitle:
       "Designed, manufactured and installed by a team based in Yelahanka New Town — so site visits happen the same week, not the next month.",
@@ -142,9 +142,9 @@ export const landingPages: LandingPage[] = [
     slug: "false-ceiling-in-yelahanka",
     service: "False Ceiling",
     location: "Yelahanka",
-    title: "False Ceiling in Yelahanka | Gypsum & PVC Ceilings | ACIPL",
+    title: "False Ceiling Contractors in Yelahanka | Gypsum, POP & PVC | ACIPL",
     description:
-      "False ceiling contractors in Yelahanka, Bangalore. Gypsum, POP and PVC ceilings with concealed lighting, AC diffuser coordination and dust-controlled installation. Free site visit.",
+      "Gypsum, POP and PVC false ceilings in Yelahanka, Bangalore, with concealed lighting and AC diffusers planned first. Free site visit: call +91 99000 94942.",
     h1: "False Ceiling in Yelahanka",
     heroSubtitle:
       "Gypsum, POP and PVC ceilings installed by a Yelahanka-based crew — with the electrical and AC coordination sorted before the grid goes up.",
@@ -232,9 +232,9 @@ export const landingPages: LandingPage[] = [
     slug: "turnkey-construction-in-yelahanka",
     service: "Turnkey Construction",
     location: "Yelahanka",
-    title: "Turnkey House Construction in Yelahanka | ACIPL Contractors",
+    title: "Turnkey House Construction in Yelahanka, Bangalore | ACIPL",
     description:
-      "Turnkey house construction in Yelahanka, Bangalore. BBMP and BDA plan sanction support, stage-linked payments, structural drawings and a fixed-scope contract. Talk to our Yelahanka office.",
+      "Turnkey house construction in Yelahanka: plan sanction support, structural drawings, stage-linked payments and a fixed-scope contract. Call +91 99000 94942.",
     h1: "Turnkey House Construction in Yelahanka",
     heroSubtitle:
       "Plan sanction to handover on your Yelahanka site — one contract, stage-linked payments, and a schedule you can hold us to.",
@@ -596,9 +596,9 @@ export const landingPages: LandingPage[] = [
     slug: "turnkey-construction-in-hebbal",
     service: "Turnkey Construction",
     location: "Hebbal",
-    title: "House Construction in Hebbal, Bangalore | Turnkey Contractors",
+    title: "House Construction Company in Hebbal, Bangalore | Turnkey | ACIPL",
     description:
-      "Turnkey house construction contractors in Hebbal, Bangalore. Plan sanction, structural design, stage-linked payments and single-contract delivery to handover. Free site assessment.",
+      "Turnkey house construction in Hebbal: plan sanction, structural design, stage-linked payments, one contract to handover. Free site assessment: +91 99000 94942.",
     h1: "Turnkey House Construction in Hebbal",
     heroSubtitle:
       "Single-contract residential construction on Hebbal plots — sanction, structure, services and finishing, with daily site supervision from North Bangalore.",

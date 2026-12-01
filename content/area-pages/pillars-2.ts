@@ -4,6 +4,7 @@
  */
 
 import type { PillarInput } from "./build"
+import { siteConfig } from "@/lib/seo/site"
 
 const ALL = "Office in Yelahanka New Town · projects across Bangalore"
 
@@ -23,7 +24,7 @@ function regional(
     primaryKeyword: `interior designers in ${lower} bangalore`,
     breadcrumbLabel: `Interior Designers in ${region} Bangalore`,
     title: `Interior Designers in ${region} Bangalore | ACIPL`,
-    description: `Interior designers in ${region} Bangalore: complete home interiors, modular kitchens, wardrobes and renovation in ${areas}. Free site visit.`,
+    description: `Interior designers in ${region} Bangalore: complete home interiors, modular kitchens, wardrobes and renovation. Free site visit: call ${siteConfig.telephoneDisplay}.`,
     h1: `Interior Designers in ${region} Bangalore`,
     badge: `Serving all of ${region} Bangalore`,
     subtitle: `Complete home interiors across ${region} Bangalore — designed in 3D, made off site and delivered by one accountable team.`,

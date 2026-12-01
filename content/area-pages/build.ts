@@ -17,6 +17,7 @@
  */
 
 import type { FaqItem } from "@/lib/seo/schema"
+import { siteConfig } from "@/lib/seo/site"
 
 import type { DetailSection, NewLandingPage } from "../new-pages/types"
 
@@ -541,6 +542,21 @@ const slugPrefix: Record<ServiceKey, string> = {
   office: "office-interior-designers-in",
 }
 
+/** Google cuts meta descriptions at roughly this many characters. */
+const DESCRIPTION_LIMIT = 160
+
+/**
+ * "<Service> in <Place>, Bangalore: <pitch>", ending with the phone number when
+ * it fits inside the limit. Search Console shows people searching "… with phone
+ * number", and a number in the snippet lets them call without opening the page.
+ * Drops ", Bangalore" before dropping the phone; never trims the pitch.
+ */
+function localDescription(lead: string, pitch: string): string {
+  const call = ` Call ${siteConfig.telephoneDisplay}.`
+  const candidates = [`${lead}, Bangalore: ${pitch}${call}`, `${lead}: ${pitch}${call}`]
+  return candidates.find((d) => d.length <= DESCRIPTION_LIMIT) ?? `${lead}, Bangalore: ${pitch}`
+}
+
 export function buildLocal(input: LocalInput, index: number): AreaPage {
   const p = profiles[input.service]
   const { place } = input
@@ -559,7 +575,7 @@ export function buildLocal(input: LocalInput, index: number): AreaPage {
     breadcrumbLabel: `${p.label} in ${place}`,
     parent: p.pillar ? { name: p.pillar.label, path: p.pillar.href } : undefined,
     title: `${p.label} in ${place}, Bangalore | ACIPL`,
-    description: `${p.label} in ${place}, Bangalore: ${input.pitch}`,
+    description: localDescription(`${p.label} in ${place}`, input.pitch),
     h1: `${p.label} in ${place}, Bangalore`,
     heroBadge: input.badge,
     heroSubtitle: input.subtitle,

@@ -13,8 +13,8 @@ import { breadcrumbSchema, faqPageSchema, serviceSchema } from "@/lib/seo/schema
 import { yelahankaConstructionFaqs } from "@/lib/seo/hand-built-faqs"
 
 export const metadata: Metadata = {
-  title: { absolute: "Home Construction Services in Yelahanka, Bangalore | ACIPL" },
-  description: "Home construction services in Yelahanka, Bangalore. Trusted residential contractors handling plan sanction, structural design and turnkey builds from foundation to handover.",
+  title: { absolute: "Home Builders & House Construction in Yelahanka, Bangalore | ACIPL" },
+  description: "House construction contractors in Yelahanka: plan sanction, structural design and turnkey builds to handover, from our New Town office. Call +91 99000 94942.",
   alternates: {
     canonical: 'https://www.ac-ipl.in/home-construction-services-in-yelahanka',
   },

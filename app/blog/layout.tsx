@@ -1,40 +1,15 @@
-import { Metadata } from 'next'
-import Script from 'next/script'
+import type { Metadata } from "next"
 
+// Applies to /blog only: each guide under /blog/[slug] sets its own title,
+// description and canonical. The breadcrumb schema lives in each page, so the
+// guides do not inherit a second, shorter BreadcrumbList from this layout.
 export const metadata: Metadata = {
-  title: { absolute: "Interior Design & Construction Blog | ACIPL Bangalore" },
-  description: 'Read ACIPL\'s blog for interior design tips, construction guides, renovation ideas and local insights for homeowners and businesses in Yelahanka, Hebbal & Bangalore.',
-  alternates: { canonical: 'https://www.ac-ipl.in/blog' }
-}
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.ac-ipl.in/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Blog",
-      "item": "https://www.ac-ipl.in/blog"
-    }
-  ]
+  title: { absolute: "Interior, Renovation & Construction Guides | ACIPL Bangalore" },
+  description:
+    "Guides for Bangalore homeowners and businesses: choosing an interior designer, apartment renovation, kitchens, false ceilings, office fit-outs and villas.",
+  alternates: { canonical: "https://www.ac-ipl.in/blog" },
 }
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      {children}
-      <Script
-        id="schema-breadcrumb-blog"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-    </>
-  )
+  return <>{children}</>
 }

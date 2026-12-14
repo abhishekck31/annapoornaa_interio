@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Script from 'next/script'
 
 export const metadata: Metadata = {
-  title: { absolute: "About ACIPL | Interior & Construction Company in Yelahanka, Bangalore" },
+  title: { absolute: "About ACIPL | Interior & Construction Company, Yelahanka" },
   description: 'Annapoorneshwari Constructions Interiors Pvt Ltd (ACIPL): interior design and construction company in Yelahanka New Town, Bangalore. Call +91 99000 94942.',
   alternates: { canonical: 'https://www.ac-ipl.in/about' }
 }

@@ -1,107 +1,85 @@
-import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
-import Navbar from "@/components/navbar"
-import Footer from "@/components/footer"
-import { ArrowRight, Building2, CalendarDays, CheckCircle2, Clock, Lightbulb, Ruler } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { ArrowRight, CalendarDays, Clock, Phone } from "lucide-react"
 
-const featuredPost = {
-  title: "How to Plan a Stress-Free Interior Project in Bangalore",
-  excerpt:
-    "A clear brief, practical budget, site-ready measurements, and early material decisions can keep your home or office interior project moving smoothly.",
-  image: "/updated-homein.jpg",
-  category: "Interior Planning",
-  date: "May 6, 2026",
-  readTime: "5 min read",
+import Footer from "@/components/footer"
+import Navbar from "@/components/navbar"
+import JsonLd from "@/components/seo/json-ld"
+import { Button } from "@/components/ui/button"
+import { blogPosts, readingMinutes } from "@/content/blog"
+import { breadcrumbSchema } from "@/lib/seo/schema"
+import { absoluteUrl, siteConfig } from "@/lib/seo/site"
+
+function formatDate(iso: string) {
+  return new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })
 }
 
-const posts = [
-  {
-    title: "Home Interior Decisions That Make Daily Living Easier",
-    excerpt:
-      "From storage planning to lighting layers, here are the choices that make a home feel easier to use after the handover.",
-    image: "/Homeinterior.png",
-    category: "Home Interiors",
-    date: "Apr 28, 2026",
-    readTime: "4 min read",
-    icon: Ruler,
-  },
-  {
-    title: "What a Productive Office Interior Needs Before Design Starts",
-    excerpt:
-      "Good office planning begins with teams, movement, acoustics, storage, and brand experience before finishes are selected.",
-    image: "/Updated-officein-services.jpg",
-    category: "Office Interiors",
-    date: "Apr 18, 2026",
-    readTime: "6 min read",
-    icon: Building2,
-  },
-  {
-    title: "Construction Planning Checks Before Site Work Begins",
-    excerpt:
-      "A practical checklist for drawings, approvals, materials, timelines, and communication before construction starts.",
-    image: "/Const1.png",
-    category: "Construction",
-    date: "Apr 8, 2026",
-    readTime: "5 min read",
-    icon: CheckCircle2,
-  },
-]
-
-const topics = [
-  "Home interiors",
-  "Office interiors",
-  "Renovation",
-  "Construction",
-  "UPVC windows and doors",
-  "False ceilings",
-  "Workstations",
-  "Project management",
-]
-
+/**
+ * Lists the real guides in `content/blog`. The previous version showed three
+ * placeholder cards that linked nowhere, so the blog had no indexable content.
+ */
 export default function BlogPage() {
+  const [featured, ...rest] = blogPosts
+
   return (
     <>
+      <JsonLd
+        id="schema-blog-list"
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          itemListElement: blogPosts.map((post, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: absoluteUrl(`/blog/${post.slug}`),
+            name: post.title,
+          })),
+        }}
+      />
+      <JsonLd
+        id="schema-breadcrumb-blog"
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ])}
+      />
       <Navbar />
       <main className="min-h-screen bg-white">
-        <section className="pt-32 pb-16 bg-gradient-to-b from-navy-50 via-white to-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-[0.95fr_1.05fr] gap-10 items-center">
+        <section className="bg-gradient-to-b from-navy-50 via-white to-white pb-16 pt-32">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
               <div>
-                <span className="text-sm md:text-base text-secondary uppercase tracking-wider font-semibold">
-                  ACIPL Blog
+                <span className="text-sm font-semibold uppercase tracking-wider text-secondary md:text-base">
+                  ACIPL Guides
                 </span>
-                <h1 className="mt-4 text-4xl md:text-6xl font-bold leading-tight text-primary">
-                  Ideas for Better Interiors, Construction, and Renovation
+                <h1 className="mt-4 text-4xl font-bold leading-tight text-primary md:text-6xl">
+                  Interior, Renovation and Construction Guides for Bangalore
                 </h1>
-                <p className="mt-6 text-lg text-gray-700 max-w-2xl">
-                  Practical notes from Annapoorneshwari Constructions Interiors Private Limited on planning, material
-                  choices, execution, and the details that make finished spaces work well.
+                <p className="mt-6 max-w-2xl text-lg text-gray-700">
+                  Practical answers to the questions our clients ask before they start: what to check, what to
+                  ask, and the order things should happen in. Written by the team at Annapoorneshwari
+                  Constructions Interiors Pvt Ltd in Yelahanka New Town.
                 </p>
-                <div className="mt-8 flex flex-col sm:flex-row gap-4">
-                  <Link href="/contact">
-                    <Button className="bg-navy-900 hover:bg-navy-800 text-white rounded-md px-6 py-3 shadow-md">
-                      Talk to Our Team
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                  </Link>
-                  <Link href="/featured-projects">
-                    <Button
-                      variant="outline"
-                      className="border-secondary text-primary hover:bg-secondary/10 rounded-md px-6 py-3"
-                    >
-                      View Projects
-                    </Button>
-                  </Link>
+                <div className="mt-8 flex flex-col gap-4 sm:flex-row" data-cta="hero">
+                  <Button asChild className="rounded-md bg-navy-900 px-6 py-3 text-white shadow-md hover:bg-navy-800">
+                    <a href={`tel:${siteConfig.telephone}`}>
+                      <Phone className="mr-2 h-4 w-4" /> Call {siteConfig.telephoneDisplay}
+                    </a>
+                  </Button>
+                  <Button asChild variant="outline" className="rounded-md border-secondary px-6 py-3 text-primary">
+                    <Link href="/featured-projects">View Projects</Link>
+                  </Button>
                 </div>
               </div>
 
-              <article className="bg-white rounded-lg border border-gray-100 shadow-xl overflow-hidden">
+              <Link
+                href={`/blog/${featured.slug}`}
+                className="group block overflow-hidden rounded-lg border border-gray-100 bg-white shadow-xl"
+              >
                 <div className="relative h-72 md:h-96">
                   <Image
-                    src={featuredPost.image}
-                    alt={featuredPost.title}
+                    src={featured.image}
+                    alt={featured.imageAlt}
                     fill
                     priority
                     sizes="(min-width: 1024px) 50vw, 100vw"
@@ -109,103 +87,78 @@ export default function BlogPage() {
                   />
                 </div>
                 <div className="p-6 md:p-8">
-                  <div className="flex flex-wrap gap-4 text-sm text-gray-600 mb-4">
-                    <span className="font-semibold text-secondary">{featuredPost.category}</span>
+                  <div className="mb-4 flex flex-wrap gap-4 text-sm text-gray-600">
+                    <span className="font-semibold text-secondary">{featured.category}</span>
                     <span className="flex items-center">
                       <CalendarDays className="mr-1.5 h-4 w-4" />
-                      {featuredPost.date}
+                      {formatDate(featured.updated)}
                     </span>
                     <span className="flex items-center">
                       <Clock className="mr-1.5 h-4 w-4" />
-                      {featuredPost.readTime}
+                      {readingMinutes(featured)} min read
                     </span>
                   </div>
-                  <h2 className="text-2xl md:text-3xl font-bold text-primary mb-3">{featuredPost.title}</h2>
-                  <p className="text-gray-700">{featuredPost.excerpt}</p>
+                  <h2 className="mb-3 text-2xl font-bold text-primary group-hover:text-gold-600 md:text-3xl">
+                    {featured.h1}
+                  </h2>
+                  <p className="text-gray-700">{featured.excerpt}</p>
                 </div>
-              </article>
+              </Link>
             </div>
           </div>
         </section>
 
-        <section className="py-16 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
-              <div>
-                <span className="text-secondary uppercase tracking-wider font-semibold">Latest Articles</span>
-                <h2 className="mt-3 text-3xl md:text-5xl font-bold text-primary">Design and Build Notes</h2>
-              </div>
-              <p className="text-gray-600 max-w-xl">
-                Short, useful reads for homeowners, office teams, builders, and property owners preparing their next
-                project.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {posts.map((post) => {
-                const Icon = post.icon
-
-                return (
-                  <article
-                    key={post.title}
-                    className="bg-white rounded-lg border border-gray-100 shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
-                  >
-                    <div className="relative h-56">
-                      <Image
-                        src={post.image}
-                        alt={post.title}
-                        fill
-                        sizes="(min-width: 768px) 33vw, 100vw"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="p-6">
-                      <div className="flex items-center justify-between gap-3 mb-4">
-                        <span className="inline-flex items-center text-sm font-semibold text-secondary">
-                          <Icon className="mr-2 h-4 w-4" />
-                          {post.category}
-                        </span>
-                        <span className="text-sm text-gray-500">{post.readTime}</span>
-                      </div>
-                      <h3 className="text-xl font-bold text-primary mb-3">{post.title}</h3>
-                      <p className="text-gray-600 mb-5">{post.excerpt}</p>
-                      <div className="flex items-center text-sm text-gray-500">
-                        <CalendarDays className="mr-2 h-4 w-4" />
-                        {post.date}
-                      </div>
-                    </div>
-                  </article>
-                )
-              })}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-16 bg-navy-50">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-10 items-start">
-              <div>
-                <span className="inline-flex items-center text-secondary uppercase tracking-wider font-semibold">
-                  <Lightbulb className="mr-2 h-5 w-5" />
-                  Topics We Cover
-                </span>
-                <h2 className="mt-3 text-3xl md:text-4xl font-bold text-primary">Guidance Across the Full Project</h2>
-                <p className="mt-4 text-gray-700">
-                  The blog is built around the questions clients ask before design, during execution, and after a
-                  project is handed over.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-                {topics.map((topic) => (
-                  <div
-                    key={topic}
-                    className="bg-white rounded-md border border-gray-100 px-4 py-3 text-center text-sm font-medium text-primary shadow-sm"
-                  >
-                    {topic}
+        <section className="bg-white py-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="mb-10 text-3xl font-bold text-primary md:text-5xl">All guides</h2>
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+              {rest.map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="group overflow-hidden rounded-lg border border-gray-100 bg-white shadow-lg transition-shadow duration-300 hover:shadow-xl"
+                >
+                  <div className="relative h-56">
+                    <Image
+                      src={post.image}
+                      alt={post.imageAlt}
+                      fill
+                      sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                      className="object-cover"
+                    />
                   </div>
-                ))}
-              </div>
+                  <div className="p-6">
+                    <div className="mb-4 flex items-center justify-between gap-3">
+                      <span className="text-sm font-semibold text-secondary">{post.category}</span>
+                      <span className="text-sm text-gray-500">{readingMinutes(post)} min read</span>
+                    </div>
+                    <h3 className="mb-3 text-xl font-bold text-primary group-hover:text-gold-600">{post.title}</h3>
+                    <p className="mb-5 text-gray-600">{post.excerpt}</p>
+                    <span className="inline-flex items-center text-sm font-semibold text-navy-900">
+                      Read the guide <ArrowRight className="ml-2 h-4 w-4" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-navy-900 py-14 text-white" data-cta="closing">
+          <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:px-6 md:flex-row md:items-center lg:px-8">
+            <div>
+              <h2 className="text-2xl font-bold md:text-3xl">Have a project in mind?</h2>
+              <p className="mt-2 text-gray-300">Free site visit and an itemised quote, with no obligation.</p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Button asChild size="lg" className="bg-gold-600 text-navy-900 hover:bg-gold-700">
+                <a href={`tel:${siteConfig.telephone}`}>
+                  <Phone className="mr-2 h-5 w-5" /> {siteConfig.telephoneDisplay}
+                </a>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white">
+                <Link href="/contact">Contact us</Link>
+              </Button>
             </div>
           </div>
         </section>

@@ -12,6 +12,7 @@ import DifferenceSection from '@/components/difference-section'
 import TestimonialsSection from '@/components/testimonials-section'
 import ProjectsSection from '@/components/projects-section'
 import Footer from '@/components/footer'
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import CTASection from '@/components/cta-section'
 import StatsSection from '@/components/stats-section'
 import FAQSection from '@/components/faq-section'
@@ -102,6 +103,7 @@ export default function Home() {
         <FAQSection />
         <CTASection />
         <Footer />
+        <MobileContactBar enquiryMessage="Hi, I'd like to discuss an interior or construction project." siteVisitHref="/contact" />
       </main>
     </>
   )

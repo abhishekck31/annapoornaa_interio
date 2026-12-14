@@ -50,6 +50,11 @@ const nextConfig = {
       { source: '/bangalore/malleshwaram', destination: '/interior-designers-in-malleshwaram', permanent: true },
       { source: '/bangalore/rajajinagar', destination: '/interior-designers-in-rajajinagar', permanent: true },
 
+      // URLs that were linked from the site but never existed. Old links on
+      // other sites or in bookmarks still land on a page that can take a lead.
+      { source: '/contact-us', destination: '/contact', permanent: true },
+      { source: '/products/chairs', destination: '/products/workstations', permanent: true },
+
       // Near-duplicate of /interior-designers-in-yelahanka, which is the keeper.
       { source: '/interior-designers-in-yelahanka-bangalore', destination: '/interior-designers-in-yelahanka', permanent: true },
     ]

@@ -148,7 +148,7 @@ const ProjectsSection = () => {
                   We believe in a collaborative process, working closely with our clients from concept to completion. Our team ensures every project is delivered on time, within budget, and with the highest standards of quality and innovation.
                 </p>
               </div>
-              <Link href="/contact-us">
+              <Link href="/contact">
                 <Button className="bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold px-4 py-2 sm:px-6 sm:py-2 rounded shadow-lg mt-2 text-sm sm:text-base">
                   Get in Touch
                 </Button>

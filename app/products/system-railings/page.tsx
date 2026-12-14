@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, ArrowRight } from "lucide-react"
@@ -139,6 +140,7 @@ const SystemRailingsPage = () => {
         </div>
       </main>
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like a quote for system railings." siteVisitHref="/contact" />
     </>
   )
 }

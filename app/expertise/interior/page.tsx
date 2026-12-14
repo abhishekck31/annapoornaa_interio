@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Card, CardContent } from "@/components/ui/card"
 import { Check } from "lucide-react"
 import Image from "next/image"
@@ -8,7 +9,7 @@ import { buildMetadata } from "@/lib/seo/metadata"
 import { serviceSchema } from "@/lib/seo/schema"
 
 export const metadata = buildMetadata({
-  title: "Interior Design Services in Bangalore | Residential & Commercial | ACIPL",
+  title: "Interior Design Services in Bangalore | Homes & Offices | ACIPL",
   description:
     "Interior design services in Bangalore covering residential, commercial, modular kitchens, false ceilings and turnkey fit-outs. In-house design and execution from concept to handover.",
   path: "/expertise/interior",
@@ -208,6 +209,7 @@ export default function InteriorExpertisePage() {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like to discuss an interior design project." siteVisitHref="/contact" />
     </main>
     </>
   )

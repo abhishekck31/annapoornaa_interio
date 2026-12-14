@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { CheckCircle, Award, Users, TrendingUp, Shield, Clock, HeartHandshake, ThumbsUp } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
@@ -189,6 +190,7 @@ const AboutPage = () => {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like to discuss an interior or construction project." siteVisitHref="/contact" />
     </main>
   )
 }

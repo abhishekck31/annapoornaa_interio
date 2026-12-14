@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Home,
@@ -527,6 +528,7 @@ export default function ServicesPage() {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like a quote for one of your services." siteVisitHref="/contact" />
     </main>
   );
 }

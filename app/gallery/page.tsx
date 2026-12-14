@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import GallerySection from "@/components/gallery-section"
 
 export default function GalleryPage() {
@@ -26,6 +27,7 @@ export default function GalleryPage() {
         </div>
       </main>
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I saw your project gallery and would like to discuss my project." siteVisitHref="/contact" />
     </>
   )
 }

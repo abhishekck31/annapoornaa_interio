@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Card, CardContent } from "@/components/ui/card"
 import { Check } from "lucide-react"
 import Image from "next/image"
@@ -208,6 +209,7 @@ export default function ConstructionExpertisePage() {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like to discuss a construction project." siteVisitHref="/contact" />
     </main>
     </>
   )

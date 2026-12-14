@@ -9,6 +9,7 @@
 import type { MetadataRoute } from "next"
 
 import { areaPages } from "@/content/area-pages"
+import { blogPosts } from "@/content/blog"
 
 import { landingPageSlugs } from "./landing-pages"
 import { nearbyPages } from "./nearby-pages"
@@ -85,7 +86,14 @@ export const areaRoutes: SiteRoute[] = areaPages.map((page) => ({
   priority: page.kind === "pillar" ? 0.9 : 0.8,
 }))
 
-export const allRoutes: SiteRoute[] = [...staticRoutes, ...landingRoutes, ...newPageRoutes, ...areaRoutes]
+/** Guides under /blog (content/blog). */
+export const blogRoutes: SiteRoute[] = blogPosts.map((post) => ({
+  path: `/blog/${post.slug}`,
+  changeFrequency: "monthly" as const,
+  priority: 0.7,
+}))
+
+export const allRoutes: SiteRoute[] = [...staticRoutes, ...landingRoutes, ...newPageRoutes, ...areaRoutes, ...blogRoutes]
 
 // Every internal link on an area page must point at a live, indexable route —
 // fail the build rather than ship a link to a 404.
@@ -103,6 +111,11 @@ export const allRoutes: SiteRoute[] = [...staticRoutes, ...landingRoutes, ...new
   for (const [slug, links] of Object.entries(nearbyPages)) {
     for (const link of links) {
       if (!live.has(link.href)) throw new Error(`nearby-pages: /${slug} links to ${link.href}, which is not a live route`)
+    }
+  }
+  for (const post of blogPosts) {
+    for (const link of post.related) {
+      if (!live.has(link.href)) throw new Error(`Blog post /blog/${post.slug} links to ${link.href}, which is not a live route`)
     }
   }
   const counts = new Map<string, number>()

@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { CheckCircle, MapPin, Star, ArrowRight, Building, Home, Briefcase, Paintbrush } from "lucide-react"
@@ -81,7 +82,7 @@ const BangaloreYelahankaPage = () => {
       title: "Premium Chairs for Yelahanka Offices",
       description:
         "Comfortable, stylish, and ergonomic chairs for offices, homes, and commercial spaces throughout Bangalore and Yelahanka.",
-      link: "/products/chairs",
+      link: "/products/workstations",
     },
   ]
 
@@ -399,6 +400,7 @@ const BangaloreYelahankaPage = () => {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like to discuss a project in Yelahanka." siteVisitHref="/contact" />
     </main>
   )
 }

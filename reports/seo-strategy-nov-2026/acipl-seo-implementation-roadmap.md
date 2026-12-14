@@ -13,9 +13,18 @@ Status key: ✅ done in code this session · 🔒 blocked on client/owner · ⏳
 | Nearby-locality internal links (272 links, build-validated) | ✅ |
 | GBP verification, categories, services, photos, review requests | 🔒 owner |
 | Citations: Justdial, Sulekha, Bing Places, Apple | 🔒 owner |
-| Retitle `/contact` away from "Interior Designers in Yelahanka" | ⏳ needs approval (main-site page) |
+| Retitle `/contact` away from "Interior Designers in Yelahanka" | ✅ Dec 2026: "Contact ACIPL \| Free Site Visit & Quote \| Yelahanka, Bangalore" |
 | D3 `/bangalore-yelahanka` and D4 duplicate Yelahanka construction page | ⏳ needs approval + GSC check |
 | Mobile performance (framer-motion in global components) | ⏳ |
+
+### December 2026 conversion fixes
+
+| Item | Status |
+|---|---|
+| Homepage "Get in Touch" button (projects section) linked to `/contact-us`, a 404 | ✅ now `/contact`; `/contact-us` 308-redirects to `/contact` |
+| `/bangalore-yelahanka` linked to `/products/chairs`, a 404 | ✅ now `/products/workstations`, plus a redirect |
+| Mobile Call / WhatsApp / Site Visit bar only on template landing pages | ✅ also on the homepage, about, services, gallery, featured projects, all product and expertise pages, and the six hand-built location pages |
+| `/blog` showed three placeholder cards that linked nowhere | ✅ replaced with the real guides |
 
 ## Priority 2: high-intent Bangalore pillars
 
@@ -55,6 +64,8 @@ Re-run when GSC data is in.
 ## Priority 5: content and authority
 
 - **Content calendar:** 14 articles, Dec 2026 to Jun 2027. Seven need client figures; seven can be written now from ACIPL's own process and projects.
+  - ✅ Dec 2026: all seven "Ready to write" guides are live under `/blog/[slug]` (`content/blog`), with BlogPosting, FAQPage and BreadcrumbList schema, a site visit form and the mobile contact bar. Each links to its service pages, and those pages link back through a "Before you start: our guides" block. The build fails if a guide links to a route that is not live.
+  - 🔒 The seven cost/price articles still wait on client figures (see `NEW_PAGES_PLACEHOLDERS.md`).
 - **Links:**
   - Clutch and GoodFirms profiles with the office clients
   - Houzz pro profile

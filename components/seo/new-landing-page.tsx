@@ -6,6 +6,7 @@ import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
 import JsonLd from "@/components/seo/json-ld"
 import MobileContactBar from "@/components/seo/mobile-contact-bar"
+import RelatedGuides from "@/components/seo/related-guides"
 import SiteVisitForm from "@/components/seo/site-visit-form"
 import { Button } from "@/components/ui/button"
 import {
@@ -406,6 +407,8 @@ const NewLandingPageTemplate = ({
             </div>
           </div>
         </section>
+
+        <RelatedGuides path={path} />
 
         {/* Closing CTA ------------------------------------------------------ */}
         <section data-cta="closing" className="bg-gradient-to-r from-navy-900 to-navy-800 py-16 text-white">

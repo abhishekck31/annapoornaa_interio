@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Sparkles, Calendar, MapPin, Star, User, ChevronLeft, ChevronRight, X } from "lucide-react"
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import ScrollAnimation from "@/components/scroll-animation"
 import Link from "next/link"
 import Image from "next/image"
@@ -202,6 +203,7 @@ export default function FeaturedProjectsPage() {
 
       <Footer />
 
+      <MobileContactBar enquiryMessage="Hi, I saw your projects and would like to discuss mine." siteVisitHref="/contact" />
       {/* Full Gallery Modal */}
       <AnimatePresence>
         {showGallery && selectedProject && (

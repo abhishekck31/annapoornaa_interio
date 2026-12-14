@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Card, CardContent } from "@/components/ui/card";
 import Link from "next/link";
 import Image from "next/image";
@@ -129,6 +130,7 @@ export default function ProductsPage() {
         </div>
       </main>
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like a quote for your building products." siteVisitHref="/contact" />
     </>
   );
 }

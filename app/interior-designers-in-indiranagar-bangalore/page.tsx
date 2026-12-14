@@ -1,5 +1,6 @@
 import Navbar from "@/components/navbar"
 import Footer from "@/components/footer"
+import MobileContactBar from "@/components/seo/mobile-contact-bar"
 import { Metadata } from "next"
 import { CheckCircle, Home, HardHat, Building2, ShieldCheck, MapPin, Star, Award, Clock, HeartHandshake } from "lucide-react"
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion"
@@ -304,6 +305,7 @@ export default function IndiranagarBangaloreInteriorDesignersPage() {
       </section>
 
       <Footer />
+      <MobileContactBar enquiryMessage="Hi, I'd like a quote for interior design in Indiranagar." siteVisitHref="/contact" />
     </main>
   )
 }

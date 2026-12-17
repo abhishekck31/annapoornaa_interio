@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "annapoornaa-interio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    // Static files and prerendered pages produced by `opennextjs-cloudflare build`.
+    // Cloudflare rejects any single asset over 25 MiB, so keep big videos out of /public.
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    // Lets the worker call itself (used by OpenNext for caching and revalidation).
+    { "binding": "WORKER_SELF_REFERENCE", "service": "annapoornaa-interio" }
+  ],
+  "images": {
+    // Cloudflare Images binding that backs next/image optimization.
+    "binding": "IMAGES"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

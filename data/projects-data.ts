@@ -35,7 +35,7 @@ export const projects: Project[] = [
       
     ],
     mainImage: "/Asmara-project/Asmara1.jpg",
-    video: "/asmaranew/WhatsApp Video 2025-04-16 at 17.01.20_c52476c6.mp4",
+    // Local mp4 (53 MiB) removed: exceeds Cloudflare Workers' 25 MiB asset limit. Vimeo embed below is what plays.
     // Using direct embed code for reliable playback on Vercel
     youtubeVideoId: "",
     embedCode: "<iframe src=\"https://player.vimeo.com/video/1080087250?h=4ca93b7197\" width=\"640\" height=\"360\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen></iframe>"

@@ -4,7 +4,7 @@ const story = $('#process'), stage = $('#stage'), canvas = $('#c'), chs = $$('.c
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches && !params.has('3d');
 
 // story position: whole number = chapter, fraction = how far through it
-let box = [], from = 0, tall = 1, view = 1; const measure = () => { const y = scrollY, q = story.getBoundingClientRect(); from = q.top + y; tall = q.height; view = stage.clientHeight || innerHeight; box = chs.map((c) => { const r = c.getBoundingClientRect(); return [r.top + y, r.height]; }); };
+let box = [], from = 0, tall = 1, view = 1; const measure = () => { const y = scrollY, q = story.getBoundingClientRect(); from = q.top + y; tall = q.height; view = stage.clientHeight || innerHeight; box = chs.map((c) => { const r = c.getBoundingClientRect(); return r.height ? [r.top + y, r.height] : [Infinity, 0]; }); }; // a chapter that isn't shown has no place in the story
 function position() { // no layout reads here: this runs on every frame
   const vh = view, y = scrollY - from; if (y <= 0) return 0; const mid = scrollY + vh * .5;
   let i = 0; while (i < box.length - 1 && mid >= box[i + 1][0]) i++; const [t, h] = box[i]; return i === 0 ? clamp((mid - t - vh * .5) / (h - vh * .5), 0, .9999) : i + clamp((mid - t) / h, 0, .9999);
@@ -16,7 +16,7 @@ const rest = (x) => { let i = 0; while (i < REST.length - 2 && x > REST[i + 1][0
 const STEPS = [['ask', 'Raise a request'], ['meet', 'Meet our expert'], ['book', 'Book with us'], ['design', 'Receive designs'], ['ground', 'Track and transact'], ['enter', 'Settle in'], ['yours', 'Make it yours']];
 $('#day').innerHTML = '<ol>' + STEPS.map(([id, t]) => `<li><a href="#${id}"><span>${t}</span></a></li>`).join('') + '</ol>';
 const dayA = $$('#day a'), dayS = STEPS.map(([id]) => chs.findIndex((c) => c.id === id));
-const jump = (id) => { const i = chs.findIndex((c) => c.id === id); if (i < 0) return false; measure(); const [t, h] = box[i]; scrollTo({ top: t + h * (id === 'yours' ? .5 : .42) - innerHeight * .5, behavior: calm ? 'auto' : 'smooth' }); return true; };
+const jump = (id, now) => { const i = chs.findIndex((c) => c.id === id); if (i < 0) return false; measure(); const [t, h] = box[i]; if (!h) return jump('lights', now); /* the finish picker needs live 3D: without it, go to the same room with its lights on */ scrollTo({ top: t + h * (id === 'yours' ? .5 : .42) - innerHeight * .5, behavior: calm || now ? 'instant' : 'smooth' }); return true; };
 document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#"]'); if (a && jump(a.getAttribute('href').slice(1))) e.preventDefault(); });
 if (location.hash.length > 1) setTimeout(() => jump(location.hash.slice(1)), 60);
 function chrome(s) { top.classList.toggle('past', s > .45); top.classList.toggle('solid', scrollY > tall - 90 + from); let n = -1; dayS.forEach((d, i) => { if (s >= d) n = i; }); dayA.forEach((a, i) => a.classList.toggle('now', i === n)); }
@@ -36,7 +36,7 @@ let mode = ''; const poster = $('#poster'), pics = (() => {
   addEventListener('scroll', show, { passive: true }); addEventListener('resize', show);
   return { show, start() { on = true; el.hidden = poster.hidden = false; cur = -1; show(); ahead(1); }, stop() { on = false; el.hidden = poster.hidden = true; } };
 })();
-function stills() { if (mode === 'still') return; mode = 'still'; document.documentElement.classList.add('still'); pics.start(); }
+function stills() { if (mode === 'still') return; mode = 'still'; const there = position() >= chs.length - 1; document.documentElement.classList.add('still'); $('#day a[href="#yours"]').parentNode.hidden = true; if (there) jump('lights', true); pics.start(); }
 const hasGL = () => { try { const g = document.createElement('canvas').getContext('webgl2'); return !!g; } catch { return false; } };
 
 async function live() {

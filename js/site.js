@@ -33,6 +33,22 @@ if (form) {
     b.disabled = false;
   });
 }
+// ---- the short form on the opening picture ----
+const quick = $('#quick');
+if (quick) quick.addEventListener('submit', async (e) => {
+  e.preventDefault(); const f = Object.fromEntries(new FormData(quick)), nt = $('.note', quick), n = f.name.trim(), p = f.phone.replace(/[^\d+]/g, ''), nb = !n, pb = p.replace(/\D/g, '').length < 10; if (f.website) return;
+  const say = (t, c) => { nt.hidden = false; nt.className = 'note ' + c; nt.textContent = t; };
+  quick.elements.name.setAttribute('aria-invalid', nb); quick.elements.phone.setAttribute('aria-invalid', pb);
+  if (nb || pb) { say(nb ? 'Add your name so we know who to ask for.' : 'Add a phone number with at least 10 digits.', 'bad'); quick.elements[nb ? 'name' : 'phone'].focus(); return; }
+  const b = $('button', quick); b.disabled = true; say('Sending your request.', '');
+  try { const r = await fetch(CONFIG.formEndpoint, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify({ project: f.project, name: n, phone: f.phone, subject: `Site visit request: ${f.project}`, page: location.pathname }) }); if (!r.ok) throw new Error(r.status); quick.reset(); say('Request sent. ACIPL will call you to fix a time for the visit.', 'ok'); }
+  catch { say('The form could not be sent from here. Call +91 99000 94942 or use WhatsApp instead.', 'bad'); }
+  b.disabled = false;
+});
+// ---- services: the picture follows the line you are on ----
+$$('.svcs [data-s]').forEach((a) => ['pointerenter', 'focus'].forEach((t) => a.addEventListener(t, () => $$('.svcp>div').forEach((d, i) => d.classList.toggle('on', i === +a.dataset.s)))));
+// ---- header turns white once the opening picture has passed ----
+const top_ = $('.top'), hero = $('.hero3'); if (hero) { const f = () => top_.classList.toggle('over', scrollY < hero.offsetHeight - 80); addEventListener('scroll', f, { passive: true }); f(); }
 // ---- project rail ----
 const rail = $('#rail');
 if (rail) { const go = (d) => rail.scrollBy({ left: d * ($('.card', rail).offsetWidth + 18), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); $$('[data-rail]').forEach((b) => b.addEventListener('click', () => go(+b.dataset.rail))); rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); } }); }

@@ -20,7 +20,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "interior",
     primaryKeyword: "living room interior design in bangalore",
     breadcrumbLabel: "Living Room Interior Design in Bangalore",
-    title: "Living Room Interior Design in Bangalore | TV Units, Ceilings | ACIPL",
+    title: "Living Room Interior Design in Bangalore | TV Units | ACIPL",
     description:
       "Living room interior design in Bangalore — layout, TV unit, false ceiling, lighting, feature walls and storage, designed in 3D and built by ACIPL.",
     h1: "Living Room Interior Design in Bangalore",
@@ -1108,7 +1108,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "construction",
     primaryKeyword: "stilt parking house construction in bangalore",
     breadcrumbLabel: "Stilt Parking House Construction in Bangalore",
-    title: "Stilt Parking House Construction in Bangalore | Stilt + Floors | ACIPL",
+    title: "Stilt Parking House Construction in Bangalore | ACIPL",
     description:
       "Stilt parking houses in Bangalore — covered parking on the stilt floor with homes above, designed for structure, drainage and approvals by ACIPL.",
     h1: "Stilt Parking House Construction in Bangalore",
@@ -1302,7 +1302,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "construction",
     primaryKeyword: "house construction for nri in bangalore",
     breadcrumbLabel: "House Construction for NRIs in Bangalore",
-    title: "House Construction for NRIs in Bangalore | Managed Remotely | ACIPL",
+    title: "House Construction for NRIs in Bangalore | Remote Build | ACIPL",
     description:
       "House construction in Bangalore for NRIs — documents checked, design approved online, stage-linked payments and regular photo and video updates.",
     h1: "House Construction for NRIs in Bangalore",
@@ -1439,7 +1439,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "construction",
     primaryKeyword: "independent house construction in bangalore",
     breadcrumbLabel: "Independent House Construction in Bangalore",
-    title: "Independent House Construction in Bangalore | Design & Build | ACIPL",
+    title: "Independent House Construction in Bangalore | ACIPL",
     description:
       "Independent house construction in Bangalore — plans, 3D elevation, approvals, structure and finishing for family homes, with materials named in the contract.",
     h1: "Independent House Construction in Bangalore",
@@ -1507,7 +1507,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "renovation",
     primaryKeyword: "apartment renovation in bangalore",
     breadcrumbLabel: "Apartment Renovation in Bangalore",
-    title: "Apartment Renovation in Bangalore | Flats, Kitchens, Bathrooms | ACIPL",
+    title: "Apartment Renovation in Bangalore | Flats & Kitchens | ACIPL",
     description:
       "Apartment and flat renovation in Bangalore — bathrooms, kitchens, flooring, wardrobes, ceilings and painting, planned around association rules.",
     h1: "Apartment Renovation in Bangalore",
@@ -1573,7 +1573,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "renovation",
     primaryKeyword: "independent house renovation in bangalore",
     breadcrumbLabel: "Independent House Renovation in Bangalore",
-    title: "Independent House Renovation in Bangalore | Old House Makeover | ACIPL",
+    title: "Independent House Renovation in Bangalore | ACIPL",
     description:
       "Renovate an independent house in Bangalore — structure check, waterproofing, rewiring, plumbing, kitchens, bathrooms, flooring and elevation updates.",
     h1: "Independent House Renovation in Bangalore",
@@ -1835,7 +1835,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "office",
     primaryKeyword: "small office interior design in bangalore",
     breadcrumbLabel: "Small Office Interior Design in Bangalore",
-    title: "Small Office Interior Design in Bangalore | Compact Offices | ACIPL",
+    title: "Small Office Interior Design in Bangalore | Compact | ACIPL",
     description:
       "Small office interior design in Bangalore — compact layouts, cabins, meeting rooms, storage and lighting that make a small space work hard.",
     h1: "Small Office Interior Design in Bangalore",
@@ -1897,7 +1897,7 @@ export const pillarInputs4: PillarInput[] = [
     service: "office",
     primaryKeyword: "office renovation in bangalore",
     breadcrumbLabel: "Office Renovation in Bangalore",
-    title: "Office Renovation in Bangalore | Refurbish Without Downtime | ACIPL",
+    title: "Office Renovation in Bangalore | Refurbishment | ACIPL",
     description:
       "Office renovation and refurbishment in Bangalore — new layouts, meeting rooms, finishes and furniture, phased so your team keeps working.",
     h1: "Office Renovation in Bangalore",

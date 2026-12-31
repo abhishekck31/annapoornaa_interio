@@ -16,7 +16,7 @@ export const pillarInputs: PillarInput[] = [
     service: "interior",
     primaryKeyword: "2bhk interior design in bangalore",
     breadcrumbLabel: "2BHK Interior Design in Bangalore",
-    title: "2BHK Interior Design in Bangalore | Complete Flat Interiors | ACIPL",
+    title: "2BHK Interior Design in Bangalore | Flat Interiors | ACIPL",
     description:
       "2BHK interior design in Bangalore: modular kitchen, wardrobes, TV unit, ceilings and lighting for your flat, designed in 3D. Free site visit and itemised quote.",
     h1: "2BHK Interior Design in Bangalore",
@@ -99,7 +99,7 @@ export const pillarInputs: PillarInput[] = [
     breadcrumbLabel: "3BHK Interior Design in Bangalore",
     title: "3BHK Interior Design in Bangalore | Full Home Interiors | ACIPL",
     description:
-      "3BHK interior design in Bangalore: complete interiors for apartments and houses — kitchen, three bedrooms, living, dining and lighting. Free visit, itemised quote.",
+      "3BHK interior design in Bangalore: complete apartment and house interiors — kitchen, bedrooms, living, dining and lighting. Free site visit and quote.",
     h1: "3BHK Interior Design in Bangalore",
     badge: NB,
     subtitle:
@@ -174,7 +174,7 @@ export const pillarInputs: PillarInput[] = [
     service: "interior",
     primaryKeyword: "villa interior design in bangalore",
     breadcrumbLabel: "Villa Interior Design in Bangalore",
-    title: "Villa Interior Design in Bangalore | Luxury Villa Interiors | ACIPL",
+    title: "Villa Interior Design in Bangalore | Luxury Villas | ACIPL",
     description:
       "Villa interior designers in Bangalore: complete interiors for villas and large independent houses — kitchens, bedrooms, staircases, lighting and ceilings.",
     h1: "Villa Interior Design in Bangalore",
@@ -652,7 +652,7 @@ export const pillarInputs: PillarInput[] = [
     serviceType: "Bathroom Renovation",
     primaryKeyword: "bathroom renovation in bangalore",
     breadcrumbLabel: "Bathroom Renovation in Bangalore",
-    title: "Bathroom Renovation in Bangalore | Waterproofing & Remodel | ACIPL",
+    title: "Bathroom Renovation in Bangalore | Waterproofing | ACIPL",
     description:
       "Bathroom renovation in Bangalore: waterproofing, new tiles, concealed plumbing, sanitaryware, glass partitions and lighting — one team, one itemised quote.",
     h1: "Bathroom Renovation in Bangalore",
@@ -814,7 +814,7 @@ export const pillarInputs: PillarInput[] = [
     breadcrumbLabel: "House Construction in North Bangalore",
     title: "House Construction in North Bangalore | Builders | ACIPL",
     description:
-      "House construction in North Bangalore by a Yelahanka-based design-and-build firm: independent houses and villas in Yelahanka, Hennur, Jakkur, Devanahalli and more.",
+      "House construction in North Bangalore by a Yelahanka design-and-build firm: homes and villas in Yelahanka, Hennur, Jakkur and Devanahalli. +91 99000 94942.",
     h1: "House Construction in North Bangalore",
     badge: "Based in Yelahanka New Town",
     subtitle:

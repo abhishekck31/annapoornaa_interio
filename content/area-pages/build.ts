@@ -136,6 +136,18 @@ export const images = {
     image: "/centuryclub/WhatsApp Image 2025-04-26 at 19.14.41_34eae5d8.jpg",
     imageAlt: "Renovated washroom with patterned grey wall tiles and a vanity counter at Century Club, Bengaluru, by ACIPL",
   },
+  retailCafe: {
+    image: "/gelatofactory/WhatsApp Image 2025-04-26 at 21.50.47_2d8dbe98.jpg",
+    imageAlt: "Retail store interior designed and executed by ACIPL for Gelato Factory in Bangalore",
+  },
+  ootyResort: {
+    image: "/ootyresort/mainres.jpg",
+    imageAlt: "Resort interior designed and built by ACIPL in Ooty, Tamil Nadu",
+  },
+  clubhouse: {
+    image: "/centuryclub/maincc.jpg",
+    imageAlt: "Renovated club interior at Century Club in Bangalore by ACIPL",
+  },
 } as const
 
 // ---------------------------------------------------------------------------

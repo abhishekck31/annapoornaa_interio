@@ -141,7 +141,7 @@ export const pillarInputs2: PillarInput[] = [
     service: "interior",
     primaryKeyword: "1bhk interior design in bangalore",
     breadcrumbLabel: "1BHK Interior Design in Bangalore",
-    title: "1BHK Interior Design in Bangalore | Compact Flat Interiors | ACIPL",
+    title: "1BHK Interior Design in Bangalore | Compact Flats | ACIPL",
     description:
       "1BHK interior design in Bangalore: space-saving kitchens, wardrobes, storage and lighting for compact flats, for owners and rental investors. Free site visit.",
     h1: "1BHK Interior Design in Bangalore",
@@ -209,7 +209,7 @@ export const pillarInputs2: PillarInput[] = [
     service: "interior",
     primaryKeyword: "budget interior designers in bangalore",
     breadcrumbLabel: "Budget Interior Designers in Bangalore",
-    title: "Budget Interior Designers in Bangalore | Affordable Interiors | ACIPL",
+    title: "Budget Interior Designers in Bangalore | Affordable | ACIPL",
     description:
       "Budget interior designers in Bangalore: affordable home interiors with an itemised quote, honest material choices and no hidden costs. Free site visit.",
     h1: "Budget Interior Designers in Bangalore",
@@ -563,7 +563,7 @@ export const pillarInputs2: PillarInput[] = [
     service: "interior",
     primaryKeyword: "bedroom interior design in bangalore",
     breadcrumbLabel: "Bedroom Interior Design in Bangalore",
-    title: "Bedroom Interior Design in Bangalore | Master & Kids Rooms | ACIPL",
+    title: "Bedroom Interior Design in Bangalore | Master & Kids | ACIPL",
     description:
       "Bedroom interior designers in Bangalore: master bedrooms, kids' rooms and guest rooms — wardrobes, bed back panels, study units, ceilings and lighting.",
     h1: "Bedroom Interior Design in Bangalore",

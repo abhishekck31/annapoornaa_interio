@@ -1489,7 +1489,7 @@ export const pillarInputs3: PillarInput[] = [
     breadcrumbLabel: "Structural Design Services in Bangalore",
     title: "Structural Design Services in Bangalore | ACIPL",
     description:
-      "Structural design and drawings in Bangalore for houses, additional floors, commercial and steel buildings — designed to Indian Standards and coordinated with services.",
+      "Structural design and drawings in Bangalore for houses, extra floors, commercial and steel buildings — to Indian Standards, coordinated with services.",
     h1: "Structural Design Services in Bangalore",
     badge: BLR,
     subtitle: "Structural design and drawings for houses, extra floors, commercial and steel buildings.",

@@ -10,7 +10,7 @@ export const villaConstructionInYelahanka: NewLandingPage = {
   breadcrumbLabel: "Villa Construction in Yelahanka",
   parent: { name: "House Construction Company in Bangalore", path: "/house-construction-company-in-bangalore" },
 
-  title: "Villa Builders in Yelahanka, Bangalore | Villa Construction | ACIPL",
+  title: "Villa Builders in Yelahanka, Bangalore | Custom Villas | ACIPL",
   description:
     "Villa construction in Yelahanka and North Bangalore: villas and duplexes with custom elevations, landscaping and interiors. Call +91 99000 94942.",
   h1: "Villa Construction in Yelahanka, Bangalore",
